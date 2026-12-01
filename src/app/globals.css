@@ -3,21 +3,21 @@
 :root {
   color-scheme: only light;
   --background: #ffffff;
-  --foreground: #000000;
+  --foreground: #b0005a;
   --card: #ffffff;
-  --card-foreground: #000000;
-  --primary: #000000;
+  --card-foreground: #b0005a;
+  --primary: #b0005a;
   --primary-foreground: #ffffff;
   --secondary: #ffffff;
-  --secondary-foreground: #000000;
+  --secondary-foreground: #b0005a;
   --muted: #ffffff;
-  --muted-foreground: #000000;
-  --accent: #000000;
+  --muted-foreground: #b0005a;
+  --accent: #b0005a;
   --accent-foreground: #ffffff;
-  --destructive: #000000;
+  --destructive: #b0005a;
   --destructive-foreground: #ffffff;
-  --border: #000000;
-  --ring: #000000;
+  --border: #b0005a;
+  --ring: #b0005a;
 }
 
 @theme inline {

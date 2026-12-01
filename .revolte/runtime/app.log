@@ -1,11 +1,10 @@
 ▲ Next.js 16.4.6 (Turbopack)
 - Local:         http://localhost:4173
 - Network:       http://0.0.0.0:4173
-✓ Ready in 252ms
-✓ Running next.config.ts took 20ms
+✓ Ready in 246ms
+✓ Running next.config.ts took 23ms
 
- GET / 200 in 265ms (next.js: 133ms, application-code: 132ms)
- GET / 200 in 38ms (next.js: 2.0ms, application-code: 36ms)
+ GET / 200 in 267ms (next.js: 136ms, application-code: 131ms)
 [browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
 
 - A server/client branch `if (typeof window !== 'undefined')`.
@@ -41,4 +40,3 @@ https://react.dev/link/hydration-mismatch
                         >
                   ...
  
- GET / 200 in 32ms (next.js: 1.0ms, application-code: 31ms)

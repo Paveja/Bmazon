@@ -9,7 +9,7 @@ export default function PhoneIllustration() {
     >
       <title id="phone-title">iPhone-style product screen illustration</title>
       <desc id="phone-description">
-        A black and white phone mockup showing colorful, simple product cards.
+        A pink and white phone mockup showing colorful, simple product cards.
       </desc>
       <rect x="14" y="8" width="252" height="524" rx="38" fill="var(--color-primary)" />
       <rect x="22" y="16" width="236" height="508" rx="31" fill="var(--color-background)" />
