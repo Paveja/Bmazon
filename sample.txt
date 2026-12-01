@@ -1,0 +1,1 @@
+Sample text with one hundred characters for checking limits, previews, and text handling in web app.
