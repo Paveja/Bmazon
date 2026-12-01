@@ -1,1 +1,2 @@
-Updated sample text file 1
+Updated sample text file 1 again
+Additional line
